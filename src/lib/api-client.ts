@@ -9,7 +9,7 @@ export const api = ky.create({
   hooks: {
     beforeRequest: [
       async ({ request }) => {
-        if (["GET", "HEAD", "OPTIONS"].includes(request.method)) return
+        if (["GET", "HEAD", "OPTIONS", "TRACE"].includes(request.method)) return
 
         let token = getCSRFToken()
         if (!token) {
