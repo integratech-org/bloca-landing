@@ -30,9 +30,7 @@ export function LinkInvalid() {
         </p>
 
         {/* Button */}
-        <Button className="w-full bg-[#C4603D] hover:bg-[#C4603D]/90" size="lg">
-          Request new link
-        </Button>
+        <Button className="lg w-full">Request new link</Button>
       </div>
     </div>
   )
