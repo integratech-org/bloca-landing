@@ -29,9 +29,7 @@ export function EmailVerified() {
         </p>
 
         {/* Button */}
-        <Button className="w-full bg-[#C4603D] hover:bg-[#C4603D]/90" size="lg">
-          Back to home
-        </Button>
+        <Button className="lg w-full">Back to home</Button>
       </div>
     </div>
   )
