@@ -1,13 +1,17 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google"
-
+import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google"
 import "./globals.css"
 import { cn } from "@/lib/utils"
 import Providers from "./providers"
 import { Metadata } from "next"
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" })
+const fontSans = Inter({ subsets: ["latin"], variable: "--font-sans" })
 
-const fontMono = Geist_Mono({
+const fontHeading = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-heading",
+})
+
+const fontMono = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
 })
@@ -37,7 +41,8 @@ export default function RootLayout({
         "antialiased",
         fontMono.variable,
         "font-sans",
-        inter.variable
+        fontSans.variable,
+        fontHeading.variable
       )}
     >
       <body>
