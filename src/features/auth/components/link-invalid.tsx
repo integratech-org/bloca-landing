@@ -4,7 +4,7 @@ import BrockenCookie from "../assets/blocky-link-expired.svg"
 
 export function LinkInvalid() {
   return (
-    <div className="flex min-h-svh items-center justify-center bg-[#FAF8F5] p-6">
+    <div className="flex min-h-svh items-center justify-center p-6">
       <div className="flex max-w-md flex-col items-center gap-6 text-center">
         {/*  Image */}
         <div className="relative h-48 w-48">
